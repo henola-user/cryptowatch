@@ -184,3 +184,12 @@ used as evidence about real cryptocurrency markets.
 
 All detailed tests, code and interpretations are
 included in the Jupyter notebook.
+
+## Notebook Execution
+
+The notebook is designed to run from top to bottom
+using the included dataset.
+
+All required data files are included in the data folder.
+
+No external API or web scraping is required.
