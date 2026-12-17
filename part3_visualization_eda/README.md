@@ -161,3 +161,21 @@ limitations when observations are dependent over time.
 
 The findings should not be treated as investment
 advice or a reliable trading signal.
+
+## Notebook Execution
+
+The Part 3 notebook is designed to run from beginning to end in Google Colab.
+
+All required input datasets are included in the data folder.
+
+The figures folder contains 12 visualisations generated during exploratory data analysis.
+
+The analysis includes:
+- Lead/lag correlation analysis
+- Bootstrap confidence intervals
+- Permutation testing
+- Sensitivity analysis
+- Volatility regime analysis
+- Management memo
+
+All findings are based on synthetic data and are intended for educational purposes.
