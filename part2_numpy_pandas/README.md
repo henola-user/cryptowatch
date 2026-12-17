@@ -275,3 +275,28 @@ establish causation or prove a trading advantage.
 
 All detailed code, checks and outputs are available
 in the Jupyter notebook.
+
+## Notebook Execution
+
+The CryptoWatch Part 2 notebook is designed to run from beginning to end in Google Colab.
+
+All required input CSV files are included in the data folder.
+
+The notebook performs price cleaning, return calculations, volatility analysis, sentiment aggregation, merging and lag-feature creation.
+
+Four output CSV files are saved in the exports folder:
+
+- coins.csv
+- prices_daily.csv
+- daily_sentiment.csv
+- posts_scored.csv
+
+All processing is performed offline without API calls or web scraping.
+
+## Validation
+
+The price cleaning results were checked against Part 1.
+
+The complete calendar contains 4,368 rows, and all five no-look-ahead validation checks passed.
+
+All four exported CSV files were checked successfully.
