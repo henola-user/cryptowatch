@@ -53,3 +53,20 @@ All four validation checks passed:
 
 The dataset is synthetic and results should not
 be interpreted as real cryptocurrency predictions.
+
+## Notebook Execution
+
+The Part 4 notebook runs using SQLite and Python.
+
+All four input CSV files are included in the data folder.
+
+The project demonstrates:
+- Basic SQL queries
+- Aggregate functions
+- INNER JOIN and LEFT JOIN
+- Common Table Expressions
+- Window functions
+- Sentiment quintile analysis
+- SQL and Pandas cross-validation
+
+All four SQL and Pandas validation checks passed.
